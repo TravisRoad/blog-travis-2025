@@ -1,0 +1,52 @@
+# All Posts
+
+- [毕业了](./posts/20250628_graduate.html) - 2025-06-28
+- [新西兰自驾游记·壹](./posts/20250426_travel-of-NZ.html) - 2025-05-02
+- [双影奇境：依然是双人游戏的SOTA](./posts/20250328_split-fiction-review.html) - 2025-03-28
+- [A Short Hike](./posts/20250113_a-short-hike.html) - 2025-02-11
+- [异星工厂 2.0 简评](./posts/20241126_factorio-2_0-game-review.html) - 2025-02-11
+- [2024 年度总结-逃出学校](./posts/20241226_2024_recap.html) - 2024-12-27
+- [猴子都能看懂的 Factorio 部署教程](./posts/20241118_monkey-friendly-factorio-deployment-guide.html) - 2024-11-18
+- [【浴中奇思】抓住未来的线头](./posts/20240909_thinking-in-the-shower-Evacuate-from-the-21st-Century.html) - 2024-09-09
+- [写在黑猴发售之前](./posts/20240819.html) - 2024-08-19
+- [如何制作一个能够正确展示中文的无头浏览器镜像](./posts/20240603_how-to-display-chinese-properly-in-headless-chrome.html) - 2024-06-03
+- [【浴中奇思】Chatgpt 会梦见奶奶讲故事吗](./posts/20240528_thinking-in-the-shower-chatgpt-dream.html) - 2024-05-28
+- [【浴中奇思】工作很累，生活不累](./posts/20240422_thinking-in-the-shower.html) - 2024-04-22
+- [『你想活出怎样的人生』](./posts/20240404_the-boy-and-the-heron.html) - 2024-04-04
+- [使用 pandoc 生成一个静态网站](./posts/20240305_generate-static-website-with-pandoc.html) - 2024-03-05
+- [HOWTO: 用 Gin 部署 Next.js 的静态构建](./posts/20240219.html) - 2024-02-19
+- [读『太白金星有点烦』](./posts/20240211_the-annoyance-of-the-gods.html) - 2024-02-11
+- [Litestream 是怎么工作的](./posts/20240208_how-litestream-work.html) - 2024-02-10
+- [terminal、shell 和 tty 的区别](./posts/20240114_difference-between-terminal-shell-tty.html) - 2024-02-08
+- [2023 年度总结](./posts/20240105_2023_recap.html) - 2024-01-14
+- [HOWTO: 在 Next.js 中实现服务端鉴权](./posts/20231231_authentication_serverside.html) - 2024-01-01
+- [为什么博德之门 3 那么好玩](./posts/20231113_baldurs_gate.html) - 2023-12-09
+- [SteamDeck is All You Need](./posts/20231025_steam_deck.html) - 2023-12-07
+- [捡一台千元价位的 Homelab](./posts/20230926_my_homelab.html) - 2023-09-30
+- [我博客中的各种小组件](./posts/1a_各种小组件.html) - 2023-08-25
+- [盗版](./posts/20230812_genuine_or_pirated.html) - 2023-08-12
+- [最近玩了什么游戏](./posts/20230802_game.html) - 2023-08-02
+- [知识与工具](./posts/20230730_knowledge_and_tools.html) - 2023-07-30
+- [锐评基地](./posts/20230715_foundation.html) - 2023-07-15
+- [为什么我总在做牛做马](./posts/20230704_why_niuma.html) - 2023-07-05
+- [为什么不玩星穹铁道了](./posts/20230705_why_not_star_railway.html) - 2023-07-05
+- [有趣的技术](./posts/20230616_interesting_tech_HN.html) - 2023-06-16
+- [成就感与连接](./posts/achievement.html) - 2023-06-04
+- [HOWTO: 提交一个软件包到 AUR](./posts/howto_make_an_aur_pkg.html) - 2023-04-28
+- [在 nextjs 中添加图像的模糊 placeholder](./posts/blurred_images_loading_nextjs.html) - 2023-04-15
+- [十三机兵防卫圈](./posts/13_sentinels_aegis_rim.html) - 2023-04-14
+- [铃芽户缔](./posts/SuzumenoTojimari.html) - 2023-03-26
+- [为什么要创作](./posts/whyNotWriting.html) - 2023-02-26
+- [人工智能和存在危机](./posts/ExistentialCrisis.html) - 2023-02-21
+- [流浪地球与科幻](./posts/sf_and_the_wandering_earth.html) - 2023-02-01
+- [Arch Linux 个人小记](./posts/archlinux_share.html) - 2023-01-20
+- [Linux 系统下输入候选框不跟随光标的问题](./posts/jetBrainsIMproblem.html) - 2023-01-14
+- [2022 年度总结](./posts/2022_final.html) - 2022-12-31
+- [Hello, world](./posts/hello_world.html) - 2022-09-28
+- [利用 fzf 实现的历史记录](./posts/zsh_history.html) - 2022-05-01
+- [Linux 系统中的信号量](./posts/Linux_mutex.html) - 2022-02-28
+- [pytorch 中 DataLoader 的问题](./posts/pytorch_DataLoader.html) - 2022-01-25
+- [javascript 的异步问题和 this 问题](./posts/vue3.html) - 2022-01-14
+- [双城之战](./posts/twocity.html) - 2022-01-07
+- [windows 3000 4200 端口神奇的消失事件](./posts/windows3000-4200port.html) - 2021-12-28
+- [失控玩家](./posts/theguy.html) - 2021-09-10
